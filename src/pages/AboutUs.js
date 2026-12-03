@@ -73,7 +73,7 @@ export default function AboutUs() {
               alignItems: "center",
             }}
           >
-            <a href="https://github.com/tarmacjupiter">
+            <a href="https://github.com/brandgr1m">
               <GitHubIcon style={{ fontSize: 36 }} />
             </a>
           </div>
